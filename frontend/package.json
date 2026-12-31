@@ -27,7 +27,7 @@
     "@react-three/fiber": "^9.8.2",
     "@react-three/drei": "^10.7.9",
     "@tauri-apps/api": "^2.0.0",
-    "zustand": "^5.1.0"
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^8.0.0",
